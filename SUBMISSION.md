@@ -2,7 +2,7 @@ Submission Header: Problem 1 - High-Precision Bond Pricing Engine
 Candidate Name: SAFAL CHATURVEDI
 Institution & Roll Identifier: VIT Bhopal | 23BCY10248
 GitHub Repository Link: https://github.com/Sxfxl05/yubi-challenge-1
-Target Commit Hash: a9ffb2ea7e5e8e7d178e447b084495cc6a08e672
+Target Commit Hash: f61a33ab6d310ff81e84b40a86935bcfa96832c3
 
 ## 1. Problem Definition
 Institutional fixed-income platforms require deterministic, sub-millisecond bond valuation across heterogeneous term-sheet structures without floating-point drift. Pricing errors arising from naive day-count arithmetic, unadjusted holiday rolls, or irregular stub periods cause direct P&L leakage and settlement breaks. Additionally, primary issuance and secondary liquidity desks require real-time price elasticity of demand ($E_d$) metrics alongside duration and convexity to calibrate institutional order-book clearing prices.
